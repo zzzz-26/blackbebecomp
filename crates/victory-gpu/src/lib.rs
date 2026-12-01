@@ -76,6 +76,8 @@ pub mod queue;
 pub mod replay;
 #[cfg(windows)]
 mod residency;
+mod idle_pool;
+mod write_ranges;
 pub mod resource;
 pub mod root;
 /// The PC's ray-tracing structures for the title's, made on the card.
